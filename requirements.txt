@@ -1,0 +1,10 @@
+Django>=5.2
+djangorestframework
+PyMySQL
+cryptography
+python-dotenv
+PyYAML
+jsonschema>=4.0.0
+requests>=2.31.0
+pytest
+pytest-django
